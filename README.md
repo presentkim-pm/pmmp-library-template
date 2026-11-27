@@ -61,7 +61,7 @@ The workflow runs PHPUnit on the renamed code before committing, then deletes it
 │       └── ci.yml                    # PHPUnit on PHP 8.4 / 8.5
 ├── assets/
 │   └── icon.png                      # Logo used by the README
-├── src/kim/present/<name>/
+├── src/kim/present/<compact>/
 │   └── <PascalName>.php              # Example class, replace it
 ├── tests/
 │   ├── <PascalName>Test.php
