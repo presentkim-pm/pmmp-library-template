@@ -1,5 +1,11 @@
 # Changelog
 
+## Unreleased
+
+### ✨ Features
+- Added PHPStan at level 9 with `phpstan-strict-rules` and `phpstan-phpunit`, the same level as
+  axolotl-pm/PocketMine-MP. Run it with `composer analyse`, CI runs it before the tests.
+
 ## 2026-11-27
 
 Rewritten from a Poggit virion template into a Composer library template for
