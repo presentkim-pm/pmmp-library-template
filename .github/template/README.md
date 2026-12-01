@@ -68,6 +68,7 @@ All classes are in `kim\present\libraryname`.
 
 ```sh
 composer install --ignore-platform-req='ext-*'
+composer analyse
 composer test
 ```
 

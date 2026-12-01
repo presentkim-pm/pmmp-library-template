@@ -58,7 +58,7 @@ The workflow runs PHPUnit on the renamed code before committing, then deletes it
 .
 ├── .github/
 │   └── workflows/
-│       └── ci.yml                    # PHPUnit on PHP 8.4 / 8.5
+│       └── ci.yml                    # PHPStan and PHPUnit on PHP 8.4 / 8.5
 ├── assets/
 │   └── icon.png                      # Logo used by the README
 ├── src/kim/present/<compact>/
@@ -69,6 +69,7 @@ The workflow runs PHPUnit on the renamed code before committing, then deletes it
 ├── CHANGELOG.md
 ├── composer.json
 ├── LICENSE
+├── phpstan.neon.dist                 # PHPStan level 9 with strict rules
 ├── phpunit.xml.dist
 └── README.md
 ```
