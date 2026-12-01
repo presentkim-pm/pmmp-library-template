@@ -14,6 +14,6 @@ final class LibraryNameTest extends TestCase{
     }
 
     public function testServerDependencyIsAutoloaded() : void{
-        self::assertNotSame("", VersionInfo::BASE_VERSION);
+        self::assertMatchesRegularExpression('/^\d+\.\d+\.\d+$/', VersionInfo::BASE_VERSION);
     }
 }
